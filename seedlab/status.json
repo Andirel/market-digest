@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:59:28.361872+00:00",
+  "generatedAt": "2026-11-30T23:44:58.770898+00:00",
   "coverage": {
     "total": 32,
     "fresh": 32,
@@ -11,11 +11,11 @@
   "assets": [
     {
       "ticker": "TSM",
-      "price": 353.339996,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 365.369995,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 42.158553,
+      "rsi": 45.611141,
       "momentum": "Bearish",
       "low52": 275.079987,
       "high52": 487.470001,
@@ -30,20 +30,20 @@
         "count": 21,
         "score": 1.761905,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "VRT",
-      "price": 178.710007,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 187.740005,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 42.294578,
-      "momentum": "Bearish",
+      "rsi": 46.061626,
+      "momentum": "Bullish",
       "low52": 147.820007,
       "high52": 379.934998,
       "ratings": {
@@ -57,19 +57,19 @@
         "count": 32,
         "score": 2.03125,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "CRDO",
-      "price": 115.57,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 120.43,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 42.11347,
+      "rsi": 44.266229,
       "momentum": "Bullish",
       "low52": 86.485001,
       "high52": 308.670013,
@@ -84,19 +84,19 @@
         "count": 20,
         "score": 1.8,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "ALAB",
-      "price": 206.839996,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 219.25,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 44.120419,
+      "rsi": 47.321129,
       "momentum": "Bullish",
       "low52": 97.889999,
       "high52": 499.476013,
@@ -111,20 +111,20 @@
         "count": 25,
         "score": 2.04,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "NBIS",
-      "price": 89.459999,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 95.330002,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 35.171335,
-      "momentum": "Bearish",
+      "rsi": 37.93847,
+      "momentum": "Bullish",
       "low52": 73.519997,
       "high52": 299.859985,
       "ratings": {
@@ -138,19 +138,19 @@
         "count": 22,
         "score": 2.181818,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "NET",
-      "price": 296.790009,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 331.75,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 49.710768,
+      "rsi": 58.970134,
       "momentum": "Bullish",
       "low52": 158.830002,
       "high52": 370.350006,
@@ -165,19 +165,19 @@
         "count": 35,
         "score": 2.142857,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "PLTR",
-      "price": 172.169998,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 168.389999,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 51.544135,
+      "rsi": 48.836239,
       "momentum": "Bullish",
       "low52": 106.370003,
       "high52": 212.940002,
@@ -192,19 +192,19 @@
         "count": 34,
         "score": 2.294118,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "SYM",
-      "price": 38.700001,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 39.990002,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 55.820567,
+      "rsi": 59.150376,
       "momentum": "Bullish",
       "low52": 30.325001,
       "high52": 86.68,
@@ -219,20 +219,20 @@
         "count": 18,
         "score": 2.722222,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "GEV",
-      "price": 735.309998,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 776.26001,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 40.496733,
-      "momentum": "Bearish",
+      "rsi": 46.506789,
+      "momentum": "Bullish",
       "low52": 574.799988,
       "high52": 1195.939941,
       "ratings": {
@@ -246,20 +246,20 @@
         "count": 37,
         "score": 1.945946,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "CCJ",
-      "price": 63.970001,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 65.639999,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 39.354481,
-      "momentum": "Bearish",
+      "rsi": 42.604843,
+      "momentum": "Bullish",
       "low52": 56.75,
       "high52": 135.240005,
       "ratings": {
@@ -273,46 +273,46 @@
         "count": 21,
         "score": 1.761905,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "LEU",
-      "price": 85.43,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 88.330002,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 37.201356,
-      "momentum": "Bearish",
+      "rsi": 40.095787,
+      "momentum": "Bullish",
       "low52": 75.910004,
       "high52": 345.600006,
       "ratings": {
         "counts": [
-          2,
-          12,
+          1,
+          13,
           7,
           0,
           0
         ],
         "count": 21,
-        "score": 2.238095,
+        "score": 2.285714,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "OKLO",
-      "price": 20.85,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 21.639999,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 39.374258,
+      "rsi": 42.348254,
       "momentum": "Bullish",
       "low52": 17.280001,
       "high52": 115.720001,
@@ -327,46 +327,46 @@
         "count": 25,
         "score": 2.28,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "CEG",
-      "price": 238.100006,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 239.699997,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 40.414342,
+      "rsi": 41.297024,
       "momentum": "Bearish",
       "low52": 228.630005,
       "high52": 380.779999,
       "ratings": {
         "counts": [
           6,
-          14,
-          5,
+          13,
+          6,
           0,
           0
         ],
         "count": 25,
-        "score": 1.96,
+        "score": 2.0,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "RKLB",
-      "price": 50.880001,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 54.27,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 45.16599,
+      "rsi": 49.404597,
       "momentum": "Bearish",
       "low52": 39.98,
       "high52": 151.0,
@@ -381,19 +381,19 @@
         "count": 22,
         "score": 2.045455,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "ASTS",
-      "price": 26.85,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 28.59,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 38.040953,
+      "rsi": 41.684498,
       "momentum": "Bullish",
       "low52": 22.5,
       "high52": 133.860001,
@@ -401,26 +401,26 @@
         "counts": [
           1,
           4,
-          6,
+          7,
           1,
-          1
+          0
         ],
         "count": 13,
-        "score": 2.769231,
+        "score": 2.615385,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "AVAV",
-      "price": 95.779999,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 100.260002,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 37.629479,
+      "rsi": 41.9646,
       "momentum": "Bearish",
       "low52": 84.269997,
       "high52": 408.25,
@@ -435,20 +435,20 @@
         "count": 25,
         "score": 1.96,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "KTOS",
-      "price": 30.389999,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 30.700001,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 38.09396,
-      "momentum": "Bearish",
+      "rsi": 39.222958,
+      "momentum": "Bullish",
       "low52": 26.6,
       "high52": 134.0,
       "ratings": {
@@ -462,20 +462,20 @@
         "count": 26,
         "score": 1.807692,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "HOOD",
-      "price": 67.919998,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 69.309998,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 34.327001,
-      "momentum": "Bearish",
+      "rsi": 36.691785,
+      "momentum": "Bullish",
       "low52": 61.259998,
       "high52": 139.75,
       "ratings": {
@@ -489,19 +489,19 @@
         "count": 33,
         "score": 2.060606,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "MELI",
-      "price": 1532.920044,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 1542.0,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 48.049611,
+      "rsi": 48.991718,
       "momentum": "Bullish",
       "low52": 1333.540039,
       "high52": 2342.0,
@@ -516,19 +516,19 @@
         "count": 25,
         "score": 1.96,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "NU",
-      "price": 12.91,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 12.97,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 53.109485,
+      "rsi": 53.616845,
       "momentum": "Bullish",
       "low52": 11.2,
       "high52": 18.98,
@@ -543,19 +543,19 @@
         "count": 23,
         "score": 2.043478,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "SOFI",
-      "price": 13.37,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 13.48,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 38.005712,
+      "rsi": 39.138895,
       "momentum": "Bearish",
       "low52": 11.95,
       "high52": 30.42,
@@ -570,46 +570,46 @@
         "count": 24,
         "score": 2.583333,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "COIN",
-      "price": 107.040001,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 103.910004,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 31.996045,
+      "rsi": 30.554186,
       "momentum": "Bearish",
       "low52": 94.879997,
       "high52": 284.73999,
       "ratings": {
         "counts": [
           5,
-          21,
-          10,
+          22,
+          9,
           2,
           1
         ],
         "count": 39,
-        "score": 2.307692,
+        "score": 2.282051,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "CRSP",
-      "price": 42.369999,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 43.400002,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 40.86508,
+      "rsi": 44.130355,
       "momentum": "Bullish",
       "low52": 38.150002,
       "high52": 63.450001,
@@ -624,19 +624,19 @@
         "count": 23,
         "score": 2.26087,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "TMDX",
-      "price": 96.18,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 95.970001,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 62.990965,
+      "rsi": 62.64019,
       "momentum": "Bullish",
       "low52": 60.105,
       "high52": 156.0,
@@ -651,10 +651,10 @@
         "count": 13,
         "score": 2.076923,
         "period": "0m",
-        "retrievedAt": "2026-11-30T08:59:28.361872+00:00"
+        "retrievedAt": "2026-11-30T23:44:58.770898+00:00"
       },
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
@@ -668,8 +668,8 @@
       "low52": 7.022404,
       "high52": 15.74394,
       "ratings": null,
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
@@ -683,8 +683,8 @@
       "low52": 1506.505737,
       "high52": 3446.622803,
       "ratings": null,
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
@@ -698,8 +698,8 @@
       "low52": 60.414719,
       "high52": 148.216003,
       "ratings": null,
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
@@ -713,8 +713,8 @@
       "low52": 20.528625,
       "high52": 97.977707,
       "ratings": null,
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
@@ -728,8 +728,8 @@
       "low52": 58.047077,
       "high52": 206.730408,
       "ratings": null,
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
@@ -743,38 +743,38 @@
       "low52": 0.206279,
       "high52": 0.604819,
       "ratings": null,
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "VTI",
-      "price": 359.399994,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "price": 361.079987,
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
-      "rsi": 45.812917,
+      "rsi": 47.278037,
       "momentum": "Bearish",
       "low52": 310.399994,
       "high52": 385.119995,
       "ratings": null,
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     },
     {
       "ticker": "SGOV",
       "price": 100.709999,
-      "asOf": "2026-11-27",
-      "expectedAsOf": "2026-11-27",
+      "asOf": "2026-11-30",
+      "expectedAsOf": "2026-11-30",
       "status": "fresh",
       "rsi": 68.947249,
       "momentum": "Bullish",
       "low52": 100.269997,
       "high52": 100.739998,
       "ratings": null,
-      "attemptedAt": "2026-11-30T08:59:28.361872+00:00",
-      "lastSuccessfulAt": "2026-11-30T08:59:28.361872+00:00",
+      "attemptedAt": "2026-11-30T23:44:58.770898+00:00",
+      "lastSuccessfulAt": "2026-11-30T23:44:58.770898+00:00",
       "refreshError": null
     }
   ],
