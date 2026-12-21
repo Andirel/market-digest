@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:19:40.435383+00:00",
+  "generatedAt": "2026-12-21T19:58:10.613215+00:00",
   "coverage": {
     "total": 32,
     "fresh": 32,
@@ -30,10 +30,10 @@
         "count": 21,
         "score": 1.761905,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -57,10 +57,10 @@
         "count": 32,
         "score": 2.03125,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -84,10 +84,10 @@
         "count": 23,
         "score": 1.826087,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -111,10 +111,10 @@
         "count": 28,
         "score": 2.0,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -138,10 +138,10 @@
         "count": 24,
         "score": 2.166667,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -165,10 +165,10 @@
         "count": 36,
         "score": 2.055556,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -192,10 +192,10 @@
         "count": 37,
         "score": 2.243243,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -219,10 +219,10 @@
         "count": 18,
         "score": 2.666667,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -246,10 +246,10 @@
         "count": 37,
         "score": 2.0,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -273,10 +273,10 @@
         "count": 21,
         "score": 1.761905,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -300,10 +300,10 @@
         "count": 22,
         "score": 2.318182,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -327,10 +327,10 @@
         "count": 26,
         "score": 2.346154,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -354,10 +354,10 @@
         "count": 26,
         "score": 2.038462,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -381,10 +381,10 @@
         "count": 22,
         "score": 2.045455,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -408,10 +408,10 @@
         "count": 14,
         "score": 2.642857,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -435,10 +435,10 @@
         "count": 25,
         "score": 1.96,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -462,10 +462,10 @@
         "count": 25,
         "score": 1.8,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -489,10 +489,10 @@
         "count": 34,
         "score": 2.058824,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -516,10 +516,10 @@
         "count": 25,
         "score": 1.96,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -543,10 +543,10 @@
         "count": 23,
         "score": 2.043478,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -570,10 +570,10 @@
         "count": 24,
         "score": 2.5,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -597,10 +597,10 @@
         "count": 39,
         "score": 2.25641,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -624,10 +624,10 @@
         "count": 23,
         "score": 2.26087,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -651,100 +651,100 @@
         "count": 13,
         "score": 2.076923,
         "period": "0m",
-        "retrievedAt": "2026-12-21T06:19:40.435383+00:00"
+        "retrievedAt": "2026-12-21T19:58:10.613215+00:00"
       },
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
       "ticker": "LINK",
-      "price": 7.858,
+      "price": 7.857086,
       "asOf": "2026-12-20",
       "expectedAsOf": "2026-12-20",
       "status": "fresh",
-      "rsi": 47.811885,
+      "rsi": 47.797761,
       "momentum": "Bullish",
       "low52": 6.714084,
       "high52": 15.74394,
       "ratings": null,
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
       "ticker": "ETH",
-      "price": 1540.26001,
+      "price": 1540.157471,
       "asOf": "2026-12-20",
       "expectedAsOf": "2026-12-20",
       "status": "fresh",
-      "rsi": 48.633824,
+      "rsi": 48.625679,
       "momentum": "Bullish",
       "low52": 1245.521851,
       "high52": 3397.897705,
       "ratings": null,
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
       "ticker": "SOL",
-      "price": 59.439999,
+      "price": 59.442879,
       "asOf": "2026-12-20",
       "expectedAsOf": "2026-12-20",
       "status": "fresh",
-      "rsi": 42.409743,
+      "rsi": 42.414613,
       "momentum": "Bullish",
       "low52": 53.003376,
       "high52": 148.216003,
       "ratings": null,
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
       "ticker": "HYPE",
-      "price": 67.220001,
+      "price": 67.15918,
       "asOf": "2026-12-20",
       "expectedAsOf": "2026-12-20",
       "status": "fresh",
-      "rsi": 56.016046,
+      "rsi": 55.91597,
       "momentum": "Bullish",
       "low52": 20.528625,
       "high52": 97.977707,
       "ratings": null,
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
       "ticker": "AAVE",
-      "price": 94.510002,
+      "price": 94.372894,
       "asOf": "2026-12-20",
       "expectedAsOf": "2026-12-20",
       "status": "fresh",
-      "rsi": 50.664626,
+      "rsi": 50.490181,
       "momentum": "Bullish",
       "low52": 58.047077,
       "high52": 187.294098,
       "ratings": null,
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
       "ticker": "ONDO",
-      "price": 0.1881,
+      "price": 0.188253,
       "asOf": "2026-12-20",
       "expectedAsOf": "2026-12-20",
       "status": "fresh",
-      "rsi": 28.001239,
+      "rsi": 28.035128,
       "momentum": "Bullish",
-      "low52": 0.18726,
+      "low52": 0.187846,
       "high52": 0.604819,
       "ratings": null,
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -758,8 +758,8 @@
       "low52": 310.399994,
       "high52": 385.119995,
       "ratings": null,
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     },
     {
@@ -773,8 +773,8 @@
       "low52": 100.269997,
       "high52": 100.739998,
       "ratings": null,
-      "attemptedAt": "2026-12-21T06:19:40.435383+00:00",
-      "lastSuccessfulAt": "2026-12-21T06:19:40.435383+00:00",
+      "attemptedAt": "2026-12-21T19:58:10.613215+00:00",
+      "lastSuccessfulAt": "2026-12-21T19:58:10.613215+00:00",
       "refreshError": null
     }
   ],
